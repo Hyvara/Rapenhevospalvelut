@@ -1,2 +1,2 @@
-# Rapenhevospalvelut
+hevospalvelut
 Henkeen ja vereen hevosmies
